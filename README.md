@@ -1,5 +1,3 @@
-> **Project moved**
->
 > This project has moved to [itzyongan.github.io/password-strength-checker](https://github.com/itzyongan/itzyongan.github.io/tree/main/password-strength-checker). This repository is archived and no longer maintained.
 
 # Password Strength Checker
